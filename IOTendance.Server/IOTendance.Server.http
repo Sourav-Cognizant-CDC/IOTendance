@@ -1,0 +1,6 @@
+@IOTendance.Server_HostAddress = http://localhost:5103
+
+GET {{IOTendance.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

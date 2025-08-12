@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "iotendance.client", "iotendance.client\iotendance.client.esproj", "{DF3ABAB4-B373-718B-DFAB-B9F7658FF62A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IOTendance.Server", "IOTendance.Server\IOTendance.Server.csproj", "{7CA5863F-16F1-49C5-941E-850F1B4E8ED9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF3ABAB4-B373-718B-DFAB-B9F7658FF62A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF3ABAB4-B373-718B-DFAB-B9F7658FF62A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF3ABAB4-B373-718B-DFAB-B9F7658FF62A}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{DF3ABAB4-B373-718B-DFAB-B9F7658FF62A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF3ABAB4-B373-718B-DFAB-B9F7658FF62A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF3ABAB4-B373-718B-DFAB-B9F7658FF62A}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{7CA5863F-16F1-49C5-941E-850F1B4E8ED9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CA5863F-16F1-49C5-941E-850F1B4E8ED9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CA5863F-16F1-49C5-941E-850F1B4E8ED9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CA5863F-16F1-49C5-941E-850F1B4E8ED9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9D87AEAC-A170-465D-B23B-EDCDF2801A59}
+	EndGlobalSection
+EndGlobal

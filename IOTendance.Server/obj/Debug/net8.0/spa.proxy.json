@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:60960",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\2420953\\source\\repos\\IOTendance\\IOTendance.Server\\..\\iotendance.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
